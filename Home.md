@@ -6,11 +6,11 @@
 
 ## Tutorial with examples
 
-See [Running the scripts](Running_the_scripts)
+See [Running the scripts](Running-the-scripts)
 
 ## Using the scripts with data centers other than EarthScope
 
-See [Using other data centers](Using_other_data_centers)
+See [Using other data centers](Using-other-data-centers)
 
 ## Perl requirements
 
