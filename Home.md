@@ -2,7 +2,7 @@
 
 1. Download the latest version of desired scripts from the [repository](https://github.com/EarthScope/fetch-scripts/).  Direct links:
   * [FetchData](https://github.com/EarthScope/fetch-scripts/raw/main/FetchData)
-  * [FetchMetadata](https://github.com/EarthScope/fetch-scripts/raw/main/FetchMetaData)
+  * [FetchMetadata](https://github.com/EarthScope/fetch-scripts/raw/main/FetchMetadata)
   * [FetchEvent](https://github.com/EarthScope/fetch-scripts/raw/main/FetchEvent)
   * [FetchSyn](https://github.com/EarthScope/fetch-scripts/raw/main/FetchSyn)
 1. Make the scripts executable (e.g 'chmod +x FetchData') if needed
