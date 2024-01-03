@@ -35,7 +35,7 @@ $ FetchSyn -N IU -S ANMO,KIP -C ZRT -evid GCMT:M201103110546A -sdepm 35000
 
 Same request, but:
 * include all stations in the virtual network _GSN
-* use a different "model":http://ds.iris.edu/ds/products/syngine/#models
+* use a different [model](http://ds.iris.edu/ds/products/syngine/#models)
 * change the sample rate to 0.05 sps
 * make the output miniseed rather than saczip
 * return velocity not the default (displacement)
